@@ -12,7 +12,7 @@ import { Badge } from "@/app/components/ui/badge";
 import { Button } from "@/app/components/ui/button";
 import { Checkbox } from "@/app/components/ui/checkbox";
 import { Trash2Icon } from "lucide-react";
-import { cn } from "@/app/_lib/utils";
+import { cn } from "@/app/lib/utils";
 
 type Todo = inferRouterOutputs<AppRouter>["todo"]["getTodos"][number];
 
