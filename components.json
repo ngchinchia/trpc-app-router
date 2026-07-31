@@ -14,9 +14,9 @@
   "rtl": false,
   "aliases": {
     "components": "@/app/components",
-    "utils": "@/app/_lib/utils",
+    "utils": "@/app/lib/utils",
     "ui": "@/app/components/ui",
-    "lib": "@/app/_lib",
+    "lib": "@/app/lib",
     "hooks": "@/app/hooks"
   },
   "menuColor": "default",
